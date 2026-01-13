@@ -1,0 +1,31 @@
+@import url('./zeroing.css');
+@import url('./theme.css');
+
+.header {
+    padding: 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.button {
+    padding: 1rem;
+    border: 1px solid var(--text-color);
+}
+
+.task {
+    padding: 2rem;
+    border-top: 1px solid var(--text-color);
+}
+
+.task__wrapper {
+    margin-bottom: 2rem;
+}
+.task__input {
+    border: 1px solid var(--text-color);
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    width: 100%;
+}

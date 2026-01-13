@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link
+            rel="stylesheet"
+            href="./src/styles/style.css"
+        />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>task-master</title>
+    </head>
+    <body>
+        <header class="header">
+            <h1>Task-master</h1>
+            <button
+                class="button toggle-button"
+                type="button"
+                id="dark-theme"
+            >
+                Темная тема
+            </button>
+        </header>
+        <main class="task">
+            <div class="task__wrapper">
+                <input
+                    type="text"
+                    class="task__input"
+                    name="task-input-title"
+                    placeholder="название задачи"
+                />
+                <input
+                    type="text"
+                    class="task__input"
+                    name="task-input-text"
+                    placeholder="текст задачи"
+                />
+                <button
+                    class="button create-button"
+                    type="button"
+                    id="createButton"
+                >
+                    Создать Задачу
+                </button>
+            </div>
+
+            <ul
+                class="task__ul"
+                id="mainList"
+            ></ul>
+        </main>
+        <footer></footer>
+    </body>
+    <script
+        type="module"
+        src="/src/index.ts"
+    ></script>
+</html>
